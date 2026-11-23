@@ -39,19 +39,22 @@ The following technologies and tools are planned for the project:
 - **Reinforcement Learning:** Investigation of adaptive speed recommendation strategies.
 - **NumPy, Pandas, and Matplotlib:** Data processing and visualization.
 
+
 ## 4. Project Documentation
 
-The following document is currently available:
+### Available Documents
 
-### Literature Review
+#### Literature Review
 
-The Literature Review examines traffic flow fundamentals, stop-and-go traffic waves, variable speed limits, short-term traffic forecasting, and artificial intelligence approaches to traffic management.
+The Literature Review examines traffic flow theory, stop-and-go waves, variable speed limits, short-term traffic forecasting, reinforcement learning methods, and similar traffic management systems.
 
-**Document:**
+**Documentation:**
 
-[View Literature Review (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Literature_Review.pdf)
+- [Read Literature Review](Literature-Review)
+- [Download Literature Review (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Literature_Review.pdf)
 
-Additional project documents will be published after completion and review.
+Additional academic documents will be published after completion and review.
+
 
 ## 5. Project Team
 
