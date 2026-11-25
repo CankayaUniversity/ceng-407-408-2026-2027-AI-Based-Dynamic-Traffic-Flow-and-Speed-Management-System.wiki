@@ -53,6 +53,14 @@ The Literature Review examines traffic flow theory, stop-and-go waves, variable 
 - [Read Literature Review](Literature-Review)
 - [Download Literature Review (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Literature_Review.pdf)
 
+#### Software Requirements Specification (SRS)
+
+The SRS defines the functional, non-functional and data requirements of the system, its use cases and user interfaces, and how each requirement will be verified.
+
+**Documentation:**
+
+- [Read Software Requirements Specification](Software-Requirements-Specification)
+
 Additional academic documents will be published after completion and review.
 
 
