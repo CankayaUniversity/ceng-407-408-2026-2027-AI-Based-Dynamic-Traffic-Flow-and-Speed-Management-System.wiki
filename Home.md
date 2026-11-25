@@ -60,6 +60,7 @@ The SRS defines the functional, non-functional and data requirements of the syst
 **Documentation:**
 
 - [Read Software Requirements Specification](Software-Requirements-Specification)
+- [Download Software Requirements Specification (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
 
 Additional academic documents will be published after completion and review.
 
