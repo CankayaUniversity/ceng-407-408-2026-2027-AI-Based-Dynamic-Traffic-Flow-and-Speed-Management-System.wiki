@@ -1,71 +1,56 @@
 
 # AI-Based Dynamic Traffic Flow and Speed Management System
 
+Welcome to the official documentation wiki of our CENG 407–408 graduation project.
+
 **Çankaya University**  
 **Department of Computer Engineering**  
-**CENG 407–408 Graduation Project**  
 **Academic Year: 2026–2027**
 
----
+## Project Overview
 
-## 1. Project Description
+The project investigates an AI-based dynamic speed management system designed to reduce stop-and-go traffic waves on signal-free arterial roads.
 
-Traffic congestion is one of the major challenges in modern transportation systems. In addition to high traffic demand, repeated acceleration and braking can create stop-and-go traffic waves, reducing overall traffic efficiency.
+The proposed approach combines microscopic traffic simulation, short-term traffic forecasting, congestion detection, and intelligent speed control.
 
-The **AI-Based Dynamic Traffic Flow and Speed Management System** aims to investigate an intelligent speed recommendation approach to improve traffic flow stability and reduce congestion.
+Our primary study area is Ankara Eskişehir Road, between Ümitköy and Söğütözü.
 
-The proposed system will utilize traffic simulation, traffic flow analysis, and artificial intelligence techniques to investigate dynamic speed recommendations for individual road segments.
+## Project Documentation
 
-The project will be evaluated in a simulation environment rather than through direct control of real-world traffic infrastructure.
+| Document | Status |
+|---|---|
+| [Literature & Related Work](Literature-and-Related-Work) | Available |
+| [Software Requirements Specification](Software-Requirements-Specification) | Available |
+| [Dataset Description & Preprocessing](Dataset-Description-and-Preprocessing) | Available — V1.0 |
 
-## 2. Project Objectives
+## Academic Deliverables
 
-The main objectives of this project are:
+| Deliverable | Submission Date |
+|---|---|
+| Literature & Related Work | November 15, 2026 |
+| Dataset Description & Preprocessing | November 29, 2026 |
+| Project Plan | December 13, 2026 |
+| Methodology | December 13, 2026 |
+| Project Report Appendix | December 25, 2026 |
+| Final Report Submission | December 25, 2026 |
+| Baseline Results Demo | December 28, 2026 |
 
-- To investigate traffic congestion and stop-and-go wave formation.
-- To develop a microscopic traffic simulation environment.
-- To investigate rule-based and artificial intelligence-based speed recommendations.
-- To evaluate the effects of different traffic density levels.
-- To compare traffic management approaches using measurable performance metrics.
-- To analyze the influence of driver compliance on traffic performance.
+## Current Progress
 
-## 3. Proposed Technologies
+The project has completed its initial literature review, requirements specification, simulation prototype, and initial synthetic dataset development.
 
-The following technologies and tools are planned for the project:
+The current primary dataset is reported to contain 106 SUMO simulation runs.
 
-- **Python:** Simulation management, data analysis, and algorithm development.
-- **SUMO:** Microscopic traffic simulation.
-- **TraCI:** Interaction between Python and SUMO.
-- **Reinforcement Learning:** Investigation of adaptive speed recommendation strategies.
-- **NumPy, Pandas, and Matplotlib:** Data processing and visualization.
+The next development stages focus on:
 
+- Expanding the simulation scenario catalogue.
+- Dataset validation and exploratory analysis.
+- Machine learning preprocessing.
+- Traffic forecasting baselines.
+- Dynamic speed control experiments.
+- Dashboard integration.
 
-## 4. Project Documentation
-
-### Available Documents
-
-#### Literature Review
-
-The Literature Review examines traffic flow theory, stop-and-go waves, variable speed limits, short-term traffic forecasting, reinforcement learning methods, and similar traffic management systems.
-
-**Documentation:**
-
-- [Read Literature Review](Literature-Review)
-- [Download Literature Review (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Literature_Review.pdf)
-
-#### Software Requirements Specification (SRS)
-
-The SRS defines the functional, non-functional and data requirements of the system, its use cases and user interfaces, and how each requirement will be verified.
-
-**Documentation:**
-
-- [Read Software Requirements Specification](Software-Requirements-Specification)
-- [Download Software Requirements Specification (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
-
-Additional academic documents will be published after completion and review.
-
-
-## 5. Project Team
+## Project Team
 
 | Name | Role |
 |---|---|
@@ -76,18 +61,13 @@ Additional academic documents will be published after completion and review.
 | Şükrü Yavuz Yardımcı | Team Member |
 | Bora Kavuncu | Team Member |
 
-## 6. Project Information
+## Academic Advisors
 
-**University:** Çankaya University
+- Asst. Prof. Dr. Abdülkadir GÖRÜR
+- Asst. Prof. Dr. Serdar ARSLAN
 
-**Department:** Computer Engineering
+## Repository
 
-**Course:** CENG 407 / CENG 408
+[GitHub Project Repository](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System)
 
-**Academic Year:** 2026–2027
-
-**Repository:** [GitHub Repository](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System)
-
----
-
-*This Wiki will be updated as the project progresses and new documentation becomes available.*
+This wiki is a living documentation resource and will be updated as the project progresses.
