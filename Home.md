@@ -1,97 +1,159 @@
 
 # AI-Based Dynamic Traffic Flow and Speed Management System
 
-Welcome to the official documentation wiki of our CENG 407–408 graduation project.
-
-**Çankaya University**  
-**Department of Computer Engineering**  
-**Academic Year: 2026–2027**
+**Çankaya University — Department of Computer Engineering**  
+**CENG 407–408 Graduation Project | 2026–2027**  
+**Last documentation update: December 4, 2026**
 
 ## Project Overview
 
-The project investigates an AI-based dynamic speed management system designed to reduce stop-and-go traffic waves on signal-free arterial roads.
+This project investigates an AI-based dynamic traffic flow and speed management system designed to reduce congestion and backward-propagating stop-and-go waves on signal-free arterial roads.
 
-The proposed approach combines microscopic traffic simulation, short-term traffic forecasting, congestion detection, and intelligent speed control.
+The proposed system combines microscopic traffic simulation, short-term traffic forecasting, congestion and shock-wave detection, multi-agent reinforcement learning, and coordinated segment-level speed recommendations.
 
-Our primary study area is Ankara Eskişehir Road, between Ümitköy and Söğütözü.
+The system is developed and evaluated within a simulation environment. Physical control of real-world roads is outside the current project scope.
 
 ## Project Objectives
 
 - Investigate the formation and propagation of stop-and-go traffic waves.
-- Develop a realistic and reproducible microscopic traffic simulation environment.
-- Generate synthetic traffic datasets under different traffic conditions.
-- Predict short-term traffic speed, flow, and congestion risk.
+- Develop a reproducible and configurable microscopic traffic simulation environment.
+- Generate diverse synthetic traffic datasets.
+- Predict traffic conditions at 5, 10, and 15-minute horizons.
 - Investigate Graph Neural Networks (GNNs) for traffic forecasting.
-- Develop Multi-Agent Reinforcement Learning (MARL) based dynamic speed control strategies.
-- Compare intelligent speed management approaches against conventional control methods.
-- Evaluate traffic efficiency, stability, safety, and environmental indicators.
-- Develop a web-based traffic monitoring and visualization dashboard.
+- Develop Multi-Agent Reinforcement Learning (MARL) based dynamic speed management.
+- Compare intelligent controllers against conventional traffic control methods.
+- Improve traffic stability, efficiency, and safety.
+- Develop an interactive traffic monitoring, simulation, and control dashboard.
+
+## Study Area
+
+Ankara Eskişehir Road — Ümitköy–Söğütözü corridor.
+
+| Parameter | Current D3 Configuration |
+|---|---|
+| Eastbound length | 9,327.4 m |
+| Westbound length | 9,526.1 m |
+| Total directional length | 18,853.5 m |
+| Road segments | 38 |
+| Segments per direction | 19 |
+| Nominal segment length | 500 m |
+| Lanes per direction | 3 |
+| Longitudinal measurement cells | 188 |
+| Lane detectors | 564 |
+| Simulation ceiling | 82 km/h |
+| Simulation step | 0.5 seconds |
+| Offline data logging | 10 seconds |
+
+The current D3 network represents the main carriageways without ramps or side-road junctions. Future network configurations will include additional connections according to the scenario catalogue.
+
+The 82 km/h value is a configured simulation ceiling, not an independently verified legal limit.
 
 ## Project Documentation
 
-| Document | Status |
-|---|---|
-| [Literature & Related Work](Literature-Review) | Available |
-| [Software Requirements Specification](Software-Requirements-Specification) | Available |
-| [Dataset Description & Preprocessing](Dataset-Description-and-Preprocessing) | Available — V1.0 |
-| Project Work Plan | Upcoming |
-| Methodology | Upcoming |
-| Project Report Appendix | Upcoming |
-| Final Project Report | Upcoming |
-
-## Academic Reports (PDF)
-
-- [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Literature_Review.pdf)
-- [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
-- [Dataset Description & Preprocessing](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Dataset_Description_and_Preprocessing.pdf)
-
-## Academic Deliverables
-
-| Deliverable | Submission Date | Status |
+| Document | Version | Status |
 |---|---|---|
-| Literature & Related Work | November 15, 2026 | Available |
-| Dataset Description & Preprocessing | November 29, 2026 | Available — V1.0 |
-| Project Plan | December 13, 2026 | Upcoming |
-| Methodology | December 13, 2026 | Upcoming |
-| Project Report Appendix | December 25, 2026 | Upcoming |
-| Final Report Submission | December 25, 2026 | Upcoming |
-| Baseline Results Demo | December 28, 2026 | Upcoming |
+| [Literature Review](Literature-Review) | Existing submission | Available |
+| [Software Requirements Specification](Software-Requirements-Specification) | V2.1 | Available — 47 pages |
+| [Dataset Description & Preprocessing](Dataset-Description-and-Preprocessing) | V2.1 | Available — 23 pages |
+| Project Work Plan | — | Upcoming |
+| Methodology | — | Upcoming |
+| Project Report Appendix | — | Upcoming |
+| Final Project Report | — | Upcoming |
 
-## Dataset Development
+## Academic Reports
 
-The project follows a simulation-first data strategy using Eclipse SUMO and TraCI.
+- [Literature Review PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Literature_Review.pdf)
+- [Software Requirements Specification V2.1 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
+- [Dataset Description & Preprocessing V2.1 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Dataset_Description_and_Preprocessing.pdf)
+
+## Simulation Dataset Development
 
 | Dataset | Description | Status |
 |---|---|---|
-| D1 | Initial accident and rule-based speed control prototype | Initial experiments conducted |
-| D2 | Detailed corridor simulation including ramps and public transport | Exploratory simulation |
-| D3 | Primary bidirectional main-road simulation dataset | 106 reported simulation runs |
+| D1 | Initial eastbound incident and rule-based VSL prototype | Historical experiments |
+| D2 | Detailed road network with ramps, junctions and road public transport | Exploratory development |
+| D3 | Bidirectional main-road traffic dataset | 94 supported run configurations |
 
-The project includes a broader simulation scenario catalogue covering categories 1.x–10.x.
+The D3 dataset includes 70 main-scenario runs and 24 parameter-sweep runs.
 
-The current primary dataset covers scenarios 1.1–1.7 and additional driver behaviour experiments. The remaining scenario categories will be implemented progressively.
+Six selected configurations were re-run with one-second vehicle trajectory recording. These are not counted as additional independent experiments.
 
-All current local traffic measurements are synthetically generated. Real-world traffic measurements have not yet been integrated.
+The previously reported total of 106 configurations remains subject to raw archive verification.
+
+## Simulation Scenario Catalogue
+
+The project includes 78 planned simulation scenarios across 10 categories.
+
+| Category | Description | Scenarios |
+|---|---|---:|
+| 1.x | Main-road normal traffic | 7 |
+| 2.x | Accidents and road obstructions | 6 |
+| 3.x | Junctions and side roads | 6 |
+| 4.x | Connections and ramps | 6 |
+| 5.x | Time-varying traffic | 5 |
+| 6.x | Vehicle types and environmental conditions | 4 |
+| 7.x | AI and system robustness | 4 |
+| 8.x | Combined and advanced scenarios | 4 |
+| 9.x | Segment-level speed management | 18 |
+| 10.x | Road vehicle diversity | 18 |
+| **Total** | | **78** |
+
+Scenarios 1.1–1.7 have documented configurations and uncontrolled simulation results. The remaining cases will be implemented and evaluated progressively.
 
 ## Proposed System Architecture
 
 ```mermaid
 flowchart TD
-    A[SUMO Traffic Simulation] --> B[TraCI Data Collection]
-    B --> C[Data Preprocessing]
-    C --> D[Feature Engineering]
-    D --> E[GNN Traffic Forecasting]
-    E --> F[Congestion and Shock Wave Detection]
-    F --> G[MARL Speed Control]
+    A[Parametric SUMO Simulation] --> B[TraCI Data Collection]
+    B --> C[Data Validation and Preprocessing]
+    C --> D[Feature Engineering and Graph Construction]
+    D --> E[Spatio-Temporal GNN]
+    E --> F[Congestion and Shock-Wave Detection]
+    F --> G[MARL Speed Controller]
     G --> H[Safety Filter]
     H --> I[Dynamic Speed Recommendations]
     I --> A
-    C --> J[Web Dashboard]
-    E --> J
-    H --> J
+    J[Rule-Based Fallback] --> H
+    K[Manual Override] --> H
+    C --> L[Interactive Dashboard]
+    E --> L
+    H --> L
 ```
 
-The diagram represents the intended system architecture. The machine learning components and live dashboard integration remain under development.
+This diagram represents the target system architecture. GNN training, MARL development and live control integration remain ongoing.
+
+## Dynamic Speed Management
+
+- Default speed recommendations: 30, 40, 50, 60, 70, 80 and 82 km/h.
+- Target control interval: 30 seconds.
+- Target live sampling interval: 5 seconds.
+- Forecast horizons: 5, 10 and 15 minutes.
+- Configurable segment lengths and road topology.
+- Safety-filtered speed recommendations.
+- Independent driver aggression and VSL compliance parameters.
+
+## Dashboard Development
+
+A recorded-results dashboard has been developed in a dedicated feature branch.
+
+Available dashboard sections include:
+
+- Overview
+- Simulation Replay
+- Traffic Heatmap
+- Time Analysis
+- Roads & Junctions
+- Scenario Comparison
+
+Forecasting, live SUMO control, scenario configuration, controller selection and safety-filtered manual intervention are target features.
+
+## GitHub Development Branches
+
+| Branch | Purpose |
+|---|---|
+| [main](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main) | Academic documentation and project website |
+| [sim/cat1-main-road-normal](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat1-main-road-normal) | SUMO simulation, scenario configurations and experimental results |
+| [feat/eskisehir-road-simulation-dashboard](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/feat/eskisehir-road-simulation-dashboard) | Interactive recorded-results dashboard |
 
 ## Technologies
 
@@ -102,53 +164,61 @@ The diagram represents the intended system architecture. The machine learning co
 | Programming | Python, TypeScript |
 | Data Processing | NumPy, Pandas |
 | Artificial Intelligence | PyTorch, GNN, MARL |
-| Data Visualization | Matplotlib |
+| Visualization | Matplotlib, Plotly, PyDeck |
 | Web Development | React, TypeScript, Vite |
+| Interactive Dashboard | Streamlit |
 | Version Control | Git, GitHub |
+
+## Academic Deliverables
+
+| Deliverable | Submission Date | Status |
+|---|---|---|
+| Literature & Related Work | November 15, 2026 | Available |
+| Dataset Description & Preprocessing | November 29, 2026 | Revised to V2.1 |
+| Project Plan | December 13, 2026 | Upcoming |
+| Methodology | December 13, 2026 | Upcoming |
+| Project Report Appendix | December 25, 2026 | Upcoming |
+| Final Report Submission | December 25, 2026 | Upcoming |
+| Baseline Results Demo | December 28, 2026 | Upcoming |
 
 ## Current Project Progress
 
 - [x] Literature review
 - [x] Software requirements specification
 - [x] Initial SUMO simulation environment
-- [x] Initial rule-based speed control experiments
+- [x] Initial rule-based control prototype
+- [x] Category 1 scenario configurations
 - [x] Initial synthetic traffic dataset generation
-- [x] Dataset Description & Preprocessing V1.0
-- [x] Initial project website
-- [ ] Complete simulation scenario catalogue
+- [x] Full 78-scenario catalogue documentation
+- [x] SRS V2.1 revision
+- [x] Dataset Description & Preprocessing V2.1 revision
+- [x] Initial recorded-results dashboard implementation
+- [ ] Complete all 78 simulation scenarios
 - [ ] Raw dataset verification
-- [ ] Exploratory data analysis
 - [ ] Machine-learning-ready preprocessing
-- [ ] Traffic forecasting model development
+- [ ] GNN forecasting model training
 - [ ] MARL controller development
-- [ ] Comparative baseline experiments
+- [ ] Target safety filter implementation and verification
+- [ ] Comparative controller evaluation
 - [ ] Live dashboard integration
 - [ ] Final system evaluation
 
 ## Project Team
 
-| Name | Student ID | Responsibility |
-|---|---|---|
-| Enes Kaan Çağlar | 202111074 | Team Leader / SUMO Simulation |
-| Ömer Alpşahin | 202211006 | Requirements Documentation |
-| Gökhan Güler | 202311039 | SUMO Simulation |
-| Ege Yüce | 202311088 | Website and Dashboard |
-| Şükrü Yavuz Yardımcı | 202211073 | Requirements Documentation |
-| Bora Kavuncu | 202311044 | Website and Dashboard |
+| Name | Student ID |
+|---|---|
+| Enes Kaan Çağlar — Team Leader | 202111074 |
+| Ömer Alpşahin | 202211006 |
+| Gökhan Güler | 202311039 |
+| Ege Yüce | 202311088 |
+| Şükrü Yavuz Yardımcı | 202211073 |
+| Bora Kavuncu | 202311044 |
 
 ## Academic Advisors
 
 - Asst. Prof. Dr. Abdülkadir GÖRÜR
 - Asst. Prof. Dr. Serdar ARSLAN
 
-## Project Resources
-
-- [GitHub Repository](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System)
-- [Eclipse SUMO](https://eclipse.dev/sumo/)
-- [SUMO Documentation](https://sumo.dlr.de/docs/)
-- [OpenStreetMap](https://www.openstreetmap.org/)
-- [PyTorch](https://pytorch.org/)
-
 ---
 
-This wiki is a living documentation resource. Project requirements, simulation configurations, datasets, methodologies, and experimental results will be reviewed and updated throughout CENG 407 and CENG 408.
+SRS V2.1 and Dataset Description & Preprocessing V2.1 constitute the current technical documentation baseline. Implementation status and experimental results will be updated as additional evidence becomes available.
