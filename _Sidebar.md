@@ -5,34 +5,44 @@
 
 ## Project Documentation
 
-- [Literature & Related Work](Literature-Review)
-- [Software Requirements Specification](Software-Requirements-Specification)
-- [Dataset Description & Preprocessing](Dataset-Description-and-Preprocessing)
+- [Literature Review](Literature-Review)
+- [Software Requirements Specification — V2.1](Software-Requirements-Specification)
+- [Dataset Description & Preprocessing — V2.1](Dataset-Description-and-Preprocessing)
 
 ## Academic Reports (PDF)
 
 - [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Literature_Review.pdf)
-- [SRS](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
-- [Dataset Description](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Dataset_Description_and_Preprocessing.pdf)
+- [SRS V2.1 — 47 pages](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
+- [Dataset V2.1 — 23 pages](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Dataset_Description_and_Preprocessing.pdf)
+
+## Development Branches
+
+- [Main Repository](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main)
+- [SUMO Simulation](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat1-main-road-normal)
+- [Simulation Dashboard](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/feat/eskisehir-road-simulation-dashboard)
+- [Dataset Access Instructions](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/feat/eskisehir-road-simulation-dashboard/website/README.md)
 
 ## Upcoming Deliverables
 
 **December 13, 2026**
+
 - Project Work Plan
 - Methodology
 
 **December 25, 2026**
+
 - Project Report Appendix
 - Final Project Report
 
 **December 28, 2026**
+
 - Baseline Results Demo
 
-## Resources
+## Technical Resources
 
-- [GitHub Repository](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System)
 - [Eclipse SUMO](https://eclipse.dev/sumo/)
 - [SUMO Documentation](https://sumo.dlr.de/docs/)
+- [TraCI Documentation](https://sumo.dlr.de/docs/TraCI.html)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [PyTorch](https://pytorch.org/)
 
@@ -42,6 +52,8 @@
 
 Computer Engineering Department
 
-CENG 407–408
+CENG 407–408 | 2026–2027
 
-2026–2027
+Documentation baseline: V2.1
+
+Last updated: December 4, 2026
