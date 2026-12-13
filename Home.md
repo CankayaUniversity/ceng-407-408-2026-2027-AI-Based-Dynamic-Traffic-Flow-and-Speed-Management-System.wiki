@@ -3,7 +3,7 @@
 
 **Çankaya University — Department of Computer Engineering**  
 **CENG 407–408 Graduation Project | 2026–2027**  
-**Last documentation update: December 4, 2026**
+**Last documentation update: December 13, 2026**
 
 ## Project Overview
 
@@ -55,8 +55,8 @@ The 82 km/h value is a configured simulation ceiling, not an independently verif
 | [Literature Review](Literature-Review) | Existing submission | Available |
 | [Software Requirements Specification](Software-Requirements-Specification) | V2.1 | Available — 47 pages |
 | [Dataset Description & Preprocessing](Dataset-Description-and-Preprocessing) | V2.1 | Available — 23 pages |
-| Project Work Plan | — | Upcoming |
-| Methodology | — | Upcoming |
+| [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Work_Plan.pdf) | V1.0 | Available |
+| [Methodology](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf) | V1.0 | Available |
 | Project Report Appendix | — | Upcoming |
 | Final Project Report | — | Upcoming |
 
@@ -65,6 +65,8 @@ The 82 km/h value is a configured simulation ceiling, not an independently verif
 - [Literature Review PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Literature_Review.pdf)
 - [Software Requirements Specification V2.1 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
 - [Dataset Description & Preprocessing V2.1 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Dataset_Description_and_Preprocessing.pdf)
+- [Project Work Plan V1.0 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Work_Plan.pdf)
+- [Methodology V1.0 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf)
 
 ## Simulation Dataset Development
 
@@ -132,18 +134,24 @@ This diagram represents the target system architecture. GNN training, MARL devel
 - Safety-filtered speed recommendations.
 - Independent driver aggression and VSL compliance parameters.
 
-## Dashboard Development
+## Project Website and Dashboard
 
-A recorded-results dashboard has been developed in a dedicated feature branch.
+The project website and the recorded-results simulation dashboard are in the [`website/`](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main/website) folder of the main branch. The website (React, TypeScript, Vite) serves the dashboard (Streamlit) at `/simulation/`. The dashboard presents recorded SUMO outputs of the D3 runs; it does not run or control SUMO live.
 
-Available dashboard sections include:
+| Dashboard section | Content |
+|---|---|
+| Overview | Run summary, road map coloured by mean speed with automatic time playback, and a scenario catalogue with filters, scenario descriptions, input differences and averaged results |
+| Simulation Replay | Every vehicle animated on its lane over the map and coloured by speed, with sudden-braking and speed-drop events; two runs can be compared on one clock and one view |
+| Traffic Heatmap | Speed, density, occupancy and flow per segment over time |
+| Time Analysis | Network-level time series and events |
+| Roads & Junctions | Segment and junction details on the map |
+| Scenario Comparison | Results of scenarios and runs side by side |
 
-- Overview
-- Simulation Replay
-- Traffic Heatmap
-- Time Analysis
-- Roads & Junctions
-- Scenario Comparison
+- The vehicle animation uses the six configurations re-run with one-second trajectory recording (scenarios 1.3, 1.5, 1.6, 1.7 and two chaos-sweep runs).
+- Scenarios are shown with readable names derived from their settings, e.g. *Busy traffic, mixed drivers (20% aggressive), sudden braking (1.7)*.
+- The website and the dashboard work without an internet connection: the basemap (OpenStreetMap data around Eskişehir Road), MapLibre GL, deck.gl and the fonts are included in the repository.
+- On Windows, `start-site.bat` and `stop-site.bat` in `website/` start and stop the website and the dashboard.
+- The SUMO outputs (about 3.1 GB) and the generated animation files are not stored in Git; [`website/README.md`](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/website/README.md) explains how to download and build them.
 
 Forecasting, live SUMO control, scenario configuration, controller selection and safety-filtered manual intervention are target features.
 
@@ -151,9 +159,10 @@ Forecasting, live SUMO control, scenario configuration, controller selection and
 
 | Branch | Purpose |
 |---|---|
-| [main](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main) | Academic documentation and project website |
+| [main](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main) | Academic documentation, project website and recorded-results simulation dashboard |
 | [sim/cat1-main-road-normal](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat1-main-road-normal) | SUMO simulation, scenario configurations and experimental results |
-| [feat/eskisehir-road-simulation-dashboard](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/feat/eskisehir-road-simulation-dashboard) | Interactive recorded-results dashboard |
+| [feat/eskisehir-road-simulation-dashboard](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/feat/eskisehir-road-simulation-dashboard) | First version of the recorded-results dashboard (merged into main) |
+| [feat/dashboard-vehicle-animation](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/feat/dashboard-vehicle-animation) | Vehicle animation replay, scenario catalogue and offline maps (merged into main) |
 
 ## Technologies
 
@@ -164,7 +173,7 @@ Forecasting, live SUMO control, scenario configuration, controller selection and
 | Programming | Python, TypeScript |
 | Data Processing | NumPy, Pandas |
 | Artificial Intelligence | PyTorch, GNN, MARL |
-| Visualization | Matplotlib, Plotly, PyDeck |
+| Visualization | Matplotlib, Plotly, PyDeck, MapLibre GL, deck.gl |
 | Web Development | React, TypeScript, Vite |
 | Interactive Dashboard | Streamlit |
 | Version Control | Git, GitHub |
@@ -175,8 +184,8 @@ Forecasting, live SUMO control, scenario configuration, controller selection and
 |---|---|---|
 | Literature & Related Work | November 15, 2026 | Available |
 | Dataset Description & Preprocessing | November 29, 2026 | Revised to V2.1 |
-| Project Plan | December 13, 2026 | Upcoming |
-| Methodology | December 13, 2026 | Upcoming |
+| Project Plan | December 13, 2026 | Available — V1.0 |
+| Methodology | December 13, 2026 | Available — V1.0 |
 | Project Report Appendix | December 25, 2026 | Upcoming |
 | Final Report Submission | December 25, 2026 | Upcoming |
 | Baseline Results Demo | December 28, 2026 | Upcoming |
@@ -193,6 +202,9 @@ Forecasting, live SUMO control, scenario configuration, controller selection and
 - [x] SRS V2.1 revision
 - [x] Dataset Description & Preprocessing V2.1 revision
 - [x] Initial recorded-results dashboard implementation
+- [x] Project Work Plan V1.0 and Methodology V1.0
+- [x] Vehicle animation replay of the trajectory-recorded runs
+- [x] Offline website and dashboard (local basemap, libraries and fonts)
 - [ ] Complete all 78 simulation scenarios
 - [ ] Raw dataset verification
 - [ ] Machine-learning-ready preprocessing

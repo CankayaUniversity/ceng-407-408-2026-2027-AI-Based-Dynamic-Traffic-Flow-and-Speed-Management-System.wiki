@@ -14,20 +14,18 @@
 - [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Literature_Review.pdf)
 - [SRS V2.1 — 47 pages](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
 - [Dataset V2.1 — 23 pages](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Dataset_Description_and_Preprocessing.pdf)
+- [Project Work Plan V1.0](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Work_Plan.pdf)
+- [Methodology V1.0](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf)
 
 ## Development Branches
 
 - [Main Repository](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main)
 - [SUMO Simulation](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat1-main-road-normal)
-- [Simulation Dashboard](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/feat/eskisehir-road-simulation-dashboard)
-- [Dataset Access Instructions](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/feat/eskisehir-road-simulation-dashboard/website/README.md)
+- [Website & Simulation Dashboard](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main/website)
+- [Vehicle Animation Branch](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/feat/dashboard-vehicle-animation)
+- [Dataset Access Instructions](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/website/README.md)
 
 ## Upcoming Deliverables
-
-**December 13, 2026**
-
-- Project Work Plan
-- Methodology
 
 **December 25, 2026**
 
@@ -56,4 +54,4 @@ CENG 407–408 | 2026–2027
 
 Documentation baseline: V2.1
 
-Last updated: December 4, 2026
+Last updated: December 13, 2026

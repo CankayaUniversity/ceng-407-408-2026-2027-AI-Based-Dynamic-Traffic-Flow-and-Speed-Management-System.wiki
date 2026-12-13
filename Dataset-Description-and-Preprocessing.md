@@ -83,7 +83,7 @@ The simulation branch contains code, configurations, analysis figures and aggreg
 
 Raw SUMO outputs are distributed separately because of their size. Download and extraction instructions are maintained in the dashboard branch README.
 
-[Raw dataset access instructions](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/feat/eskisehir-road-simulation-dashboard/website/README.md)
+[Raw dataset access instructions](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/website/README.md)
 
 ## Complete Simulation Scenario Catalogue
 
