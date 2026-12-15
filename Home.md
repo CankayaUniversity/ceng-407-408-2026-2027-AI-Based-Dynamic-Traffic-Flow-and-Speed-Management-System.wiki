@@ -57,7 +57,7 @@ The 82 km/h value is a configured simulation ceiling, not an independently verif
 | [Dataset Description & Preprocessing](Dataset-Description-and-Preprocessing) | V2.1 | Available — 23 pages |
 | [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Work_Plan.pdf) | V1.0 | Available |
 | [Methodology](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf) | V1.0 | Available |
-| Project Report Appendix | — | Upcoming |
+| [Project Report Appendix A](Project-Report-Appendix) | CENG 407 | Available — 3 pages |
 | Final Project Report | — | Upcoming |
 
 ## Academic Reports
@@ -67,6 +67,7 @@ The 82 km/h value is a configured simulation ceiling, not an independently verif
 - [Dataset Description & Preprocessing V2.1 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Dataset_Description_and_Preprocessing.pdf)
 - [Project Work Plan V1.0 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Work_Plan.pdf)
 - [Methodology V1.0 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf)
+- [Project Report Appendix A PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Report_Appendix_A.pdf)
 
 ## Simulation Dataset Development
 
