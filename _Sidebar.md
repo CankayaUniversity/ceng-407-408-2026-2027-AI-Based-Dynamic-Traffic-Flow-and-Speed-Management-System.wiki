@@ -9,6 +9,7 @@
 - [Software Requirements Specification — V2.1](Software-Requirements-Specification)
 - [Dataset Description & Preprocessing — V2.1](Dataset-Description-and-Preprocessing)
 - [Project Report Appendix A](Project-Report-Appendix)
+- [CENG 407 Final Project Report](Final-Project-Report)
 
 ## Academic Reports (PDF)
 
@@ -18,6 +19,7 @@
 - [Project Work Plan V1.0](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Work_Plan.pdf)
 - [Methodology V1.0](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf)
 - [Project Report Appendix A](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Report_Appendix_A.pdf)
+- [CENG 407 Final Report — 44 pages](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Final_Project_Report.pdf)
 
 ## Development Branches
 
@@ -28,10 +30,6 @@
 - [Dataset Access Instructions](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/website/README.md)
 
 ## Upcoming Deliverables
-
-**December 25, 2026**
-
-- Final Project Report
 
 **December 28, 2026**
 
@@ -55,4 +53,4 @@ CENG 407–408 | 2026–2027
 
 Documentation baseline: V2.1
 
-Last updated: December 15, 2026
+Last updated: December 18, 2026

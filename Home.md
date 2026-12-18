@@ -3,7 +3,7 @@
 
 **Çankaya University — Department of Computer Engineering**  
 **CENG 407–408 Graduation Project | 2026–2027**  
-**Last documentation update: December 13, 2026**
+**Last documentation update: December 18, 2026**
 
 ## Project Overview
 
@@ -58,7 +58,7 @@ The 82 km/h value is a configured simulation ceiling, not an independently verif
 | [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Work_Plan.pdf) | V1.0 | Available |
 | [Methodology](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf) | V1.0 | Available |
 | [Project Report Appendix A](Project-Report-Appendix) | CENG 407 | Available — 3 pages |
-| Final Project Report | — | Upcoming |
+| [CENG 407 Final Project Report](Final-Project-Report) | V1.0 | Available — 44 pages |
 
 ## Academic Reports
 
@@ -68,6 +68,7 @@ The 82 km/h value is a configured simulation ceiling, not an independently verif
 - [Project Work Plan V1.0 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Work_Plan.pdf)
 - [Methodology V1.0 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf)
 - [Project Report Appendix A PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Report_Appendix_A.pdf)
+- [CENG 407 Final Project Report PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Final_Project_Report.pdf)
 
 ## Simulation Dataset Development
 
@@ -76,12 +77,15 @@ The 82 km/h value is a configured simulation ceiling, not an independently verif
 | D1 | Initial eastbound incident and rule-based VSL prototype | Historical experiments |
 | D2 | Detailed road network with ramps, junctions and road public transport | Exploratory development |
 | D3 | Bidirectional main-road traffic dataset | 94 supported run configurations |
+| v2 | Second-generation simulator: 11 vehicle classes, rubbernecking, late merging; Category 2 accident scenarios | 210 runs (21 scenarios × 10 seeds) |
 
 The D3 dataset includes 70 main-scenario runs and 24 parameter-sweep runs.
 
 Six selected configurations were re-run with one-second vehicle trajectory recording. These are not counted as additional independent experiments.
 
 The previously reported total of 106 configurations remains subject to raw archive verification.
+
+The v2 accident dataset compares 16 crash variants with no-crash twins on the same seeds. The v2 simulator and its outputs are not yet in the repository; results are summarised in the [Final Project Report](Final-Project-Report).
 
 ## Simulation Scenario Catalogue
 
@@ -101,7 +105,7 @@ The project includes 78 planned simulation scenarios across 10 categories.
 | 10.x | Road vehicle diversity | 18 |
 | **Total** | | **78** |
 
-Scenarios 1.1–1.7 have documented configurations and uncontrolled simulation results. The remaining cases will be implemented and evaluated progressively.
+Scenarios 1.1–1.7 and 2.1–2.6 have documented configurations and uncontrolled simulation results. The remaining cases will be implemented and evaluated progressively.
 
 ## Proposed System Architecture
 
@@ -187,8 +191,8 @@ Forecasting, live SUMO control, scenario configuration, controller selection and
 | Dataset Description & Preprocessing | November 29, 2026 | Revised to V2.1 |
 | Project Plan | December 13, 2026 | Available — V1.0 |
 | Methodology | December 13, 2026 | Available — V1.0 |
-| Project Report Appendix | December 25, 2026 | Upcoming |
-| Final Report Submission | December 25, 2026 | Upcoming |
+| Project Report Appendix | December 25, 2026 | Available |
+| Final Report Submission | December 25, 2026 | Available — V1.0 |
 | Baseline Results Demo | December 28, 2026 | Upcoming |
 
 ## Current Project Progress
@@ -206,6 +210,8 @@ Forecasting, live SUMO control, scenario configuration, controller selection and
 - [x] Project Work Plan V1.0 and Methodology V1.0
 - [x] Vehicle animation replay of the trajectory-recorded runs
 - [x] Offline website and dashboard (local basemap, libraries and fonts)
+- [x] Category 2 accident scenarios simulated without control (v2 simulator, 210 runs)
+- [x] Project Report Appendix A and CENG 407 Final Project Report
 - [ ] Complete all 78 simulation scenarios
 - [ ] Raw dataset verification
 - [ ] Machine-learning-ready preprocessing
