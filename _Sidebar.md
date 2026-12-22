@@ -6,7 +6,7 @@
 ## Project Documentation
 
 - [Literature Review](Literature-Review)
-- [Software Requirements Specification — V2.1](Software-Requirements-Specification)
+- [Software Requirements Specification — V2.2](Software-Requirements-Specification)
 - [Dataset Description & Preprocessing — V2.1](Dataset-Description-and-Preprocessing)
 - [Project Report Appendix A](Project-Report-Appendix)
 - [CENG 407 Final Project Report](Final-Project-Report)
@@ -14,7 +14,7 @@
 ## Academic Reports (PDF)
 
 - [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Literature_Review.pdf)
-- [SRS V2.1 — 47 pages](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
+- [SRS V2.2 — 50 pages](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
 - [Dataset V2.1 — 23 pages](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Dataset_Description_and_Preprocessing.pdf)
 - [Project Work Plan V1.0](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Work_Plan.pdf)
 - [Methodology V1.0](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf)
@@ -51,6 +51,6 @@ Computer Engineering Department
 
 CENG 407–408 | 2026–2027
 
-Documentation baseline: V2.1
+Documentation baseline: SRS V2.2, Dataset V2.1
 
-Last updated: December 18, 2026
+Last updated: December 22, 2026
