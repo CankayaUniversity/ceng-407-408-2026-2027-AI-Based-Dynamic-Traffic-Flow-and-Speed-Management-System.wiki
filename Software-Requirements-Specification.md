@@ -2,16 +2,16 @@
 # Software Requirements Specification (SRS)
 
 **Course:** CENG 407–408  
-**Current version:** 2.1  
-**Revision date:** December 4, 2026  
-**Document length:** 47 pages  
+**Current version:** 2.2  
+**Revision date:** December 22, 2026  
+**Document length:** 50 pages  
 **Status:** Current technical requirements baseline
 
 ## Document Purpose
 
 The Software Requirements Specification defines the functional, non-functional, data, interface, operational, and evaluation requirements of the AI-Based Dynamic Traffic Flow and Speed Management System.
 
-Version 2.1 preserves the original SRS structure, requirement identifiers, use cases, diagrams, historical prototype results, and academic references while incorporating the approved technical decisions and subsequent simulation development.
+Version 2.2 revises the wording of the document and adds the Category 2–4 simulation runs (210, 205 and 238 runs) as evidence. All requirement IDs and priorities are unchanged. It preserves the original SRS structure, requirement identifiers, use cases, diagrams, historical prototype results, and academic references while incorporating the approved technical decisions and subsequent simulation development.
 
 ## Requirement Summary
 
@@ -215,12 +215,13 @@ The complete GNN/MARL system, target safety constraints and live control functio
 
 ## Full SRS Document
 
-[View Software Requirements Specification V2.1 — PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
+[View Software Requirements Specification V2.2 — PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
 
-The full 47-page document includes the detailed requirements, UML diagrams, operating modes, interface specifications, use cases, acceptance criteria, historical prototype results, references and technical appendices.
+The full 50-page document includes the detailed requirements, UML diagrams, operating modes, interface specifications, use cases, acceptance criteria, historical prototype results, references and technical appendices.
 
 ## Related Documentation
 
 - [Home](Home)
 - [Literature Review](Literature-Review)
 - [Dataset Description & Preprocessing](Dataset-Description-and-Preprocessing)
+
