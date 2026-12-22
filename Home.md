@@ -3,7 +3,7 @@
 
 **Çankaya University — Department of Computer Engineering**  
 **CENG 407–408 Graduation Project | 2026–2027**  
-**Last documentation update: December 18, 2026**
+**Last documentation update: December 22, 2026**
 
 ## Project Overview
 
@@ -53,7 +53,7 @@ The 82 km/h value is a configured simulation ceiling, not an independently verif
 | Document | Version | Status |
 |---|---|---|
 | [Literature Review](Literature-Review) | Existing submission | Available |
-| [Software Requirements Specification](Software-Requirements-Specification) | V2.1 | Available — 47 pages |
+| [Software Requirements Specification](Software-Requirements-Specification) | V2.2 | Available — 50 pages |
 | [Dataset Description & Preprocessing](Dataset-Description-and-Preprocessing) | V2.1 | Available — 23 pages |
 | [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Work_Plan.pdf) | V1.0 | Available |
 | [Methodology](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf) | V1.0 | Available |
@@ -63,7 +63,7 @@ The 82 km/h value is a configured simulation ceiling, not an independently verif
 ## Academic Reports
 
 - [Literature Review PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Literature_Review.pdf)
-- [Software Requirements Specification V2.1 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
+- [Software Requirements Specification V2.2 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/SRS.pdf)
 - [Dataset Description & Preprocessing V2.1 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Dataset_Description_and_Preprocessing.pdf)
 - [Project Work Plan V1.0 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Work_Plan.pdf)
 - [Methodology V1.0 PDF](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf)
@@ -204,7 +204,7 @@ Forecasting, live SUMO control, scenario configuration, controller selection and
 - [x] Category 1 scenario configurations
 - [x] Initial synthetic traffic dataset generation
 - [x] Full 78-scenario catalogue documentation
-- [x] SRS V2.1 revision
+- [x] SRS V2.2 revision
 - [x] Dataset Description & Preprocessing V2.1 revision
 - [x] Initial recorded-results dashboard implementation
 - [x] Project Work Plan V1.0 and Methodology V1.0
@@ -240,4 +240,5 @@ Forecasting, live SUMO control, scenario configuration, controller selection and
 
 ---
 
-SRS V2.1 and Dataset Description & Preprocessing V2.1 constitute the current technical documentation baseline. Implementation status and experimental results will be updated as additional evidence becomes available.
+SRS V2.2 and Dataset Description & Preprocessing V2.1 constitute the current technical documentation baseline. Implementation status and experimental results will be updated as additional evidence becomes available.
+
