@@ -60,7 +60,7 @@ The 82 km/h value is a configured simulation ceiling, not an independently verif
 | [Methodology](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf) | V1.0 | Available |
 | [Project Report Appendix A](Project-Report-Appendix) | CENG 407 | Available — 3 pages |
 | [CENG 407 Final Project Report](Final-Project-Report) | V1.0 | Available — 44 pages |
-| [CENG 407 Project Presentation](Project-Presentation) | December 2026 | Available — 23 slides |
+| [CENG 407 Project Presentation](Project-Presentation) | December 2026 | Available — 24 slides |
 | [Simulation Results](Simulation-Results) | Categories 1–5 | Updated December 26, 2026 |
 
 ## Academic Reports

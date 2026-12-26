@@ -23,7 +23,7 @@
 - [Methodology V1.0](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf)
 - [Project Report Appendix A](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Report_Appendix_A.pdf)
 - [CENG 407 Final Report — 44 pages](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Final_Project_Report.pdf)
-- [CENG 407 Presentation — 23 slides](https://raw.githubusercontent.com/wiki/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/files/CENG407_Project_Presentation.pdf)
+- [CENG 407 Presentation — 24 slides](https://raw.githubusercontent.com/wiki/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/files/CENG407_Project_Presentation.pdf)
 
 ## Development Branches
 
