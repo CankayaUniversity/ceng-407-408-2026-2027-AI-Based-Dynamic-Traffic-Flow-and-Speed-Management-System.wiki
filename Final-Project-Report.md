@@ -87,7 +87,7 @@ A crash blocks one or two eastbound lanes 5.25 km after Ümitköy; every crash r
 
 ![Queue length behind the crash over time](https://raw.githubusercontent.com/wiki/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/images/final_report_week2_queue.jpg)
 
-The v2 simulator and the accident outputs are not yet in the repository; they will be added with the CENG 408 data audit.
+**Update after the report (December 26, 2026):** the v2 simulator is now in the repository and Categories 3–5 have been simulated as well. See [Simulation Results](Simulation-Results).
 
 ### Dashboard
 

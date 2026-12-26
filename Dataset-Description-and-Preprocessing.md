@@ -105,6 +105,8 @@ All 78 scenario definitions are included individually in the full Dataset V2.1 r
 
 Category 1 has documented configurations and uncontrolled simulation results. Historical D1 and exploratory D2 work do not establish completion of all incident, junction and ramp scenarios.
 
+**Update after V2.1 (December 26, 2026):** Categories 2–5 have been simulated since this document was written. See [Simulation Results](Simulation-Results).
+
 ## Implemented Category 1 Scenarios
 
 | ID | Scenario | Demand (veh/h/direction) | Seeds |

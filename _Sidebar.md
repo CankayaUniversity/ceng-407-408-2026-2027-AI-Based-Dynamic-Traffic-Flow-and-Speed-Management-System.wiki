@@ -10,6 +10,8 @@
 - [Dataset Description & Preprocessing — V2.1](Dataset-Description-and-Preprocessing)
 - [Project Report Appendix A](Project-Report-Appendix)
 - [CENG 407 Final Project Report](Final-Project-Report)
+- [CENG 407 Project Presentation](Project-Presentation)
+- [Simulation Results — Categories 1–5](Simulation-Results)
 
 ## Academic Reports (PDF)
 
@@ -21,11 +23,13 @@
 - [Methodology V1.0](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Methodology.pdf)
 - [Project Report Appendix A](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Project_Report_Appendix_A.pdf)
 - [CENG 407 Final Report — 44 pages](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/Final_Project_Report.pdf)
+- [CENG 407 Presentation — 23 slides](https://raw.githubusercontent.com/wiki/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/files/CENG407_Project_Presentation.pdf)
 
 ## Development Branches
 
 - [Main Repository](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main)
-- [SUMO Simulation](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat1-main-road-normal)
+- [SUMO Simulation](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main/simulation/sumo-eskisehir-road)
+- [Category 5 Branch](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat5-time-varying-demand)
 - [Website & Simulation Dashboard](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main/website)
 - [Vehicle Animation Branch](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/feat/dashboard-vehicle-animation)
 - [Dataset Access Instructions](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/website/README.md)
@@ -54,4 +58,4 @@ CENG 407–408 | 2026–2027
 
 Documentation baseline: SRS V2.2, Dataset V2.1
 
-Last updated: December 22, 2026
+Last updated: December 26, 2026
