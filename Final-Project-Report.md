@@ -85,7 +85,7 @@ A crash blocks one or two eastbound lanes 5.25 km after Ümitköy; every crash r
 - The middle lane is the worst lane to lose in dense traffic.
 - Rubbernecking builds a 3.5–4.2 km queue on the opposite carriageway in heavy traffic.
 
-![Queue length behind the crash over time](https://raw.githubusercontent.com/wiki/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/images/final_report_week2_queue.jpg)
+![Queue length behind the crash over time](https://raw.githubusercontent.com/wiki/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/images/final_report_category2_queue.jpg)
 
 **Update after the report (December 26, 2026):** the v2 simulator is now in the repository and Categories 3–5 have been simulated as well. See [Simulation Results](Simulation-Results).
 
