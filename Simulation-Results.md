@@ -11,7 +11,7 @@
 | 5 | 5.1–5.5 | Demand that changes over time | 236 | The same vehicles cost far more delay when they are concentrated in time or in one direction |
 | **Total** | **30** | | **983** | |
 
-Main scenarios run with 10 random seeds. From Category 2 on they are compared with a twin: the same traffic without the effect under study. Categories 1–4 are in the `main` branch. Category 5 is in the branch [`sim/cat5-time-varying-demand`](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat5-time-varying-demand) and not merged yet.
+Main scenarios run with 10 random seeds. From Category 2 on they are compared with a twin: the same traffic without the effect under study. All five categories are in the `main` branch.
 
 ## Category 5 — Demand That Changes over Time
 
@@ -46,7 +46,7 @@ One row is one minute of one road segment. The split is by seed: 1–7 training,
 | Category 5 | 236 | 876,960 |
 | **Total** | **679** | **2,103,840** |
 
-The tables and raw outputs are not stored in Git. The outputs of Categories 1–4 are on Google Drive ([instructions](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/website/README.md)). The Category 5 outputs are not on Drive yet; they can be simulated again from the branch.
+The tables and raw outputs are not stored in Git. The outputs of Categories 1–4 are on Google Drive ([instructions](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/website/README.md)). The Category 5 outputs are not on Drive yet; they can be simulated again with the code in the repository.
 
 ## Limitations
 
@@ -56,6 +56,5 @@ The tables and raw outputs are not stored in Git. The outputs of Categories 1–
 
 ## Details
 
-- [Simulation README, Categories 2–4 (main)](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/simulation/sumo-eskisehir-road/README.md)
-- [Simulation README with Category 5 (branch)](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/sim/cat5-time-varying-demand/simulation/sumo-eskisehir-road/README.md)
+- [Simulation README, Categories 2–5](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/blob/main/simulation/sumo-eskisehir-road/README.md)
 - [CENG 407 Project Presentation](Project-Presentation)

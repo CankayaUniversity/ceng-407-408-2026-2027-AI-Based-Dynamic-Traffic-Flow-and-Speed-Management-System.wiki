@@ -113,7 +113,7 @@ The project includes 78 planned simulation scenarios across 10 categories.
 | 10.x | Road vehicle diversity | 18 |
 | **Total** | | **78** |
 
-Categories 1–5 (30 of 78 scenarios) are simulated and documented. Categories 1–4 are in the main branch; Category 5 is in [`sim/cat5-time-varying-demand`](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat5-time-varying-demand) and not merged yet. The remaining cases will be implemented and evaluated progressively.
+Categories 1–5 (30 of 78 scenarios) are simulated and documented. All of them are in the main branch. The remaining cases will be implemented and evaluated progressively.
 
 ## Proposed System Architecture
 
@@ -149,7 +149,7 @@ This diagram represents the target system architecture. GNN training, MARL devel
 
 ## Project Website and Dashboard
 
-The project website and the recorded-results simulation dashboard are in the [`website/`](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main/website) folder of the main branch. The website (React, TypeScript, Vite) serves the dashboard (Streamlit) at `/simulation/`. The dashboard in the main branch presents the 747 recorded runs of Categories 1–4 (113 scenario variants); with Category 5 it shows 983 runs (145 variants). It does not run or control SUMO live.
+The project website and the recorded-results simulation dashboard are in the [`website/`](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main/website) folder of the main branch. The website (React, TypeScript, Vite) serves the dashboard (Streamlit) at `/simulation/`. The dashboard presents the 983 recorded runs of Categories 1–5 (145 scenario variants); without the Category 5 outputs, which are not on Google Drive yet, it shows the 747 runs of Categories 1–4. It does not run or control SUMO live.
 
 | Dashboard section | Content |
 |---|---|
@@ -172,12 +172,12 @@ Forecasting, live SUMO control, scenario configuration, controller selection and
 
 | Branch | Purpose |
 |---|---|
-| [main](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main) | Academic documentation, SUMO simulation (Categories 1–4), project website and recorded-results dashboard |
+| [main](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/main) | Academic documentation, SUMO simulation (Categories 1–5), project website and recorded-results dashboard |
 | [sim/cat1-main-road-normal](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat1-main-road-normal) | Category 1: main-road traffic, scenario configurations and results |
 | [sim/cat2-main-road-accident](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat2-main-road-accident) | Category 2: accidents and blocked lanes |
 | [sim/cat3-junctions-side-roads](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat3-junctions-side-roads) | Category 3: junctions and side roads |
 | [sim/cat4-ramps-weaving-lane-drop](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat4-ramps-weaving-lane-drop) | Category 4: ramps, weaving and lane drop |
-| [sim/cat5-time-varying-demand](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat5-time-varying-demand) | Category 5: demand that changes over time, new road map and dashboard support (not merged yet) |
+| [sim/cat5-time-varying-demand](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/sim/cat5-time-varying-demand) | Category 5: demand that changes over time, new road map and dashboard support (merged into main) |
 | [feat/dashboard-all-weeks-integration](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/feat/dashboard-all-weeks-integration) | Dashboard support for Categories 1–4 |
 | [feat/eskisehir-road-simulation-dashboard](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/feat/eskisehir-road-simulation-dashboard) | First version of the recorded-results dashboard (merged into main) |
 | [feat/dashboard-vehicle-animation](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-AI-Based-Dynamic-Traffic-Flow-and-Speed-Management-System/tree/feat/dashboard-vehicle-animation) | Vehicle animation replay, scenario catalogue and offline maps (merged into main) |
